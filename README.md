@@ -1,5 +1,7 @@
 # Adaptive Decision Optimization Engine
 
+![Adaptive Decision Optimization project banner](assets/readme-hero.png)
+
 Recruiter-ready reinforcement learning project exploring exploration vs exploitation in stationary Gaussian multi-armed bandits.
 
 This repository is a cleaned, independent portfolio project based on sequential decision optimisation. It does not include private briefs, answer sheets, grading feedback, submission files, training material or restricted source material.
